@@ -1,0 +1,13 @@
+{
+  "name": "agencia-criativa-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto Agência Criativa Web com SASS modular e metodologia BEM",
+  "scripts": {
+    "sass:build": "sass scss/estilos.scss css/estilos.css --style=expanded",
+    "sass:watch": "sass --watch scss/estilos.scss:css/estilos.css --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}

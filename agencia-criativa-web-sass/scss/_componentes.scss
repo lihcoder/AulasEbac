@@ -1,0 +1,70 @@
+@use "variaveis" as *;
+@use "mixins" as *;
+
+// Componentes reutilizáveis e elementos internos de cards/formulários.
+/* Componentes compartilhados */
+.section-label { display: flex; align-items: center; gap: 0.65rem; margin: 0 0 1.1rem; color: $cor-roxo; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.section-label {
+  &__dot { width: 0.55rem; aspect-ratio: 1; border-radius: 50%; background: currentColor; }
+}
+.heading__title { margin: 0; font: 600 clamp(2.15rem, 4.8vw, 3.75rem)/1.12 $fonte-titulo; letter-spacing: -0.055em; }
+.heading { &__highlight { color: $cor-roxo; } }
+.button {
+  @include botao-padrao;
+
+  &:hover { transform: translateY(-0.15rem); }
+
+  &__icon { font-size: 1.1em; }
+
+  &--primary { background: $cor-roxo;
+    &:hover { background: $cor-roxo-escuro; }
+  }
+
+  &--submit { width: 100%; }
+}
+.text-link { font-size: 0.9rem; font-weight: 700; }
+.text-link__icon { margin-left: 0.35rem; color: $cor-roxo; }
+
+
+.about-values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgb(32 29 53 / 10%); }
+.about-values__item { display: flex; flex-direction: column; gap: 0.25rem; }
+.about-values__number { color: $cor-roxo; font-size: 0.75rem; font-weight: 700; }
+.about-values__title { font: 600 0.95rem $fonte-titulo; }
+.about-values__description { color: $cor-muted; font-size: 0.72rem; line-height: 1.45; }
+.section-intro { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 3rem; }
+.section-intro__description { max-width: 22rem; margin: 0 0 0.4rem; color: $cor-muted; }
+.service-card { display: flex; flex-direction: column; min-height: 20rem; padding: clamp(1.2rem, 2vw, 1.7rem); background: $branco; border: 1px solid rgb(32 29 53 / 8%); border-radius: $raio-card; transition: transform 180ms ease, box-shadow 180ms ease; }
+.service-card:hover { transform: translateY(-0.35rem); box-shadow: $sombra-suave; }
+.service-card--featured { color: $branco; background: $cor-ink; }
+.service-card__number { color: $cor-muted; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; }
+.service-card__number--inverse { color: $cor-texto-claro; }
+.service-card__icon { margin-top: 1.5rem; color: $cor-roxo; font-size: 2.2rem; }
+.service-card__title { margin: 1rem 0 0.5rem; font: 600 1.25rem $fonte-titulo; }
+.service-card__description { margin: 0 0 1.5rem; color: $cor-muted; font-size: 0.88rem; }
+.service-card__description--inverse { color: $cor-texto-claro; }
+.service-card__link { display: flex; justify-content: space-between; align-items: center; margin-top: auto; font-size: 0.82rem; font-weight: 700; }
+.service-card__link-icon { color: $cor-roxo; font-size: 1.1rem; }
+.testimonial-card { display: flex; flex-direction: column; min-height: 18rem; padding: clamp(1.3rem, 2.5vw, 2rem); color: $cor-ink; background: $branco; border-radius: $raio-card; }
+.testimonial-card--highlight { background: $cor-lilas; }
+.testimonial-card__stars { color: $cor-estrela; letter-spacing: 0.15em; }
+.testimonial-card__quote { flex: 1; margin: 1.2rem 0 1.8rem; font: 500 1.05rem/1.55 $fonte-titulo; }
+.testimonial-card__person { display: flex; align-items: center; gap: 0.75rem; }
+.testimonial-card__avatar { width: 2.8rem; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
+.testimonial-card__name { font-size: 0.82rem; }
+.testimonial-card__role { color: $cor-muted; font-size: 0.72rem; }
+.contact-details { display: grid; gap: 1.1rem; margin-top: 2.5rem; font-style: normal; }
+.contact-details__item { display: flex; align-items: center; gap: 1rem; }
+.contact-details__icon { display: grid; width: 2.8rem; aspect-ratio: 1; flex: 0 0 auto; place-items: center; color: $cor-roxo; background: $branco; border-radius: 50%; font-size: 1.2rem; }
+.contact-details__text { margin: 0; color: $cor-muted; font-size: 0.9rem; }
+.contact-details__label { color: $cor-ink; }
+.contact-details__link:hover { color: $cor-roxo; text-decoration: underline; }
+.contact-form { padding: clamp(1.5rem, 4vw, 2.5rem); background: $branco; border-radius: 1.5rem; box-shadow: $sombra-suave; }
+.contact-form__heading { margin: 0; }
+.contact-form__title { margin: 0; font: 600 1.65rem $fonte-titulo; }
+.contact-form__description { margin: 0.35rem 0 1.5rem; }
+.contact-form__note { margin: 0.85rem 0 0; text-align: center; }
+.form-field { display: grid; gap: 0.45rem; margin-bottom: 1.1rem; }
+.form-field__label { font-size: 0.85rem; font-weight: 700; }
+.form-field__control { width: 100%; padding: 0.9rem 1rem; color: $cor-ink; background: $cor-campo; border: 1px solid $cor-borda-campo; border-radius: 0.7rem; resize: vertical; }
+.form-field__control::placeholder { color: $cor-placeholder; }
+.form-field__control:focus { outline: 2px solid $cor-roxo; outline-offset: 1px; }

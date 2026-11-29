@@ -1,0 +1,28 @@
+@use "variaveis" as *;
+@use "sass:math";
+
+// Mixins reutilizáveis para padrões recorrentes.
+@mixin espacamento-secao($vertical: clamp(4.5rem, 9vw, 8rem)) {
+  padding-block: $vertical;
+}
+
+@mixin botao-padrao($fundo: $cor-roxo, $texto: $branco) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $espacamento-base * 1.2;
+  min-height: 3.4rem;
+  padding: 0.85rem 1.35rem;
+  border: 0;
+  border-radius: 99rem;
+  color: $texto;
+  background: $fundo;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+@mixin foco-visivel($cor: $cor-foco) {
+  outline: 0.2rem solid $cor;
+  outline-offset: 0.2rem;
+}

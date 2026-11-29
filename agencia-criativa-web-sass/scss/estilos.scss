@@ -1,0 +1,6 @@
+// Ponto de entrada SASS: os partials são carregados com @use.
+@use "variaveis" as *;
+@use "mixins" as *;
+@use "base";
+@use "componentes";
+@use "layout";

@@ -1,0 +1,18 @@
+// Reset e estilos globais.
+@use "variaveis" as *;
+@use "mixins" as *;
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; font-size: 100%; }
+body { margin: 0; color: $cor-ink; background: $cor-fundo; font-family: $fonte-corpo; line-height: 1.65; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { @include foco-visivel; }
+/* Blocos utilitários de layout */
+.layout-container { width: $largura-container; margin-inline: auto; }
+.layout-section { @include espacamento-secao; }
+.accessibility-skip-link { position: absolute; z-index: 1000; top: 0.5rem; left: 0.5rem; padding: 0.75rem 1rem; color: $branco; background: $cor-ink; transform: translateY(-150%); }
+.accessibility-skip-link:focus { transform: translateY(0); }
+

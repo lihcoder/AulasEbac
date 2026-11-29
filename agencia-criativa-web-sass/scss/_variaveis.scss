@@ -1,0 +1,32 @@
+@use "sass:math";
+
+// Tokens globais do projeto. Centralize aqui as decisões visuais.
+$cor-ink: #201d35;
+$cor-muted: #777487;
+$cor-roxo: #7857e8;
+$cor-roxo-escuro: #6040ce;
+$cor-lilas: #eee9ff;
+$cor-fundo: #fbfaff;
+$branco: #ffffff;
+$fonte-corpo: "DM Sans", sans-serif;
+$fonte-titulo: "Space Grotesk", sans-serif;
+$largura-container: min(88%, 76rem);
+$raio-card: 1.25rem;
+$sombra-suave: 0 1.25rem 3.5rem rgb(39 25 89 / 10%);
+
+// Escala de espaçamento para manter consistência entre componentes.
+$espacamento-base: 1rem;
+$espacamento-xs: math.div($espacamento-base, 4);
+$espacamento-sm: math.div($espacamento-base, 2);
+$espacamento-md: $espacamento-base;
+$espacamento-lg: $espacamento-base * 1.5;
+$espacamento-xl: $espacamento-base * 2;
+$cor-foco: #ffb84d;
+$cor-texto-claro: #c2bfd0;
+$cor-destaque-claro: #b7a5ff;
+$cor-estrela: #e5a52c;
+$cor-campo: #faf9fd;
+$cor-borda-campo: #e5e1ef;
+$cor-placeholder: #a09cad;
+$cor-rodape: #17152b;
+$cor-rodape-texto: #aaa6ba;
